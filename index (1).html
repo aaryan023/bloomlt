@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BloomIt — India's First 60-Minute Celebration Decoration Service</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"> </span>
+        <span class="logo-text">BloomIt</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn-nav">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#packages">Packages</a>
+      <a href="#about">About</a>
+      <a href="#contact">Book Now</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Delhi NCR's #1 Same-Day Decoration</div>
+      <h1 class="hero-title">
+        Celebrations<br />
+        <em>Delivered in</em><br />
+        <span class="highlight">60 Minutes</span>
+      </h1>
+      <p class="hero-sub">India's First On-Demand Decoration Service — Birthdays, Anniversaries, Newborns, Corporate & Festivals. No advance booking needed.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Book Your Decoration</a>
+        <a href="#how-it-works" class="btn-ghost">See How It Works</a>
+      </div>
+      <div class="hero-tags">
+        <span>  Birthdays</span>
+        <span>  Anniversaries</span>
+        <span>  Newborn</span>
+        <span>  Corporate</span>
+        <span>  Festivals</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card floating">
+        <div class="card-icon"> </div>
+        <div class="card-text">
+          <strong>60-Min Guarantee</strong>
+  
+          <span>Always On Time</span>
+        </div>
+  
+      </div>
+    
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder">
+          <div class="decor-art">
+            <!-- <div class="balloon b1">🎈</div>
+            <div class="balloon b2">🎉</div>
+            <div class="balloon b3">🎊</div>
+            <div class="balloon b4">🎈</div>
+            <div class="balloon b5">🎀</div>
+            <div class="decor-text">Your Celebration<br/><span>Beautifully Done</span></div> -->
+            <img src="bloomlt.png" alt="60-Minute Guarantee" />
+          </div>
+        </div>
+      </div>
+      <div class="hero-card-2 floating-2">
+        <div class="stars">★★★★★</div>
+        <span>1,000+ Happy Families</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-num" data-target="800">0</span><span class="stat-suffix">M+</span>
+        <p>Birthdays in India/Year</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="33">0</span><span class="stat-suffix">M</span>
+        <p>Delhi NCR Population</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-prefix">USD </span><span class="stat-num" data-target="5">0</span><span class="stat-suffix">.69B</span>
+        <p>India Events Industry</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="60">0</span><span class="stat-suffix"> Min</span>
+        <p>Guaranteed Setup Time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PHOTO GALLERY SLIDESHOW ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2>Beautiful <em>Celebrations</em> We've Done</h2>
+        <p>Real setups, real smiles — see what BloomIt can do for your special day.</p>
+      </div>
+
+      <!-- Slideshow -->
+      <div class="slideshow-wrap">
+        <div class="slideshow" id="mainSlideshow">
+          <!-- Slide 1 -->
+          <div class="slide active">
+            <div class="slide-img-wrap">
+              <!-- Replace src with your photo: e.g. src="photo1.jpg" -->
+              <img src="birthday.png" alt="Birthday Decoration" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+              <div class="slide-placeholder">
+                <span> </span>
+                <p>Birthday Decoration<br/><small>Replace: photo1.jpg</small></p>
+              </div>
+            </div>
+            <div class="slide-caption">Birthday Celebration — South Delhi</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="Anniversary.png" alt="Anniversary Decoration" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+              <div class="slide-placeholder">
+                <span>💍</span>
+                <p>Anniversary Setup<br/><small>Replace: photo2.jpg</small></p>
+              </div>
+            </div>
+            <div class="slide-caption">Anniversary Setup — Gurgaon</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="little.png" alt="Newborn Welcome" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+              <div class="slide-placeholder">
+                <span> </span>
+                <p>Newborn Welcome<br/><small>Replace: photo3.jpg</small></p>
+              </div>
+            </div>
+            <div class="slide-caption">Newborn Welcome — Noida</div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="event.png" alt="Corporate Event" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+              <div class="slide-placeholder">
+                <span> </span>
+                <p>Corporate Event<br/><small>Replace: photo4.jpg</small></p>
+              </div>
+            </div>
+            <div class="slide-caption">Corporate Event — Delhi</div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="Festival.png" alt="Festival Decoration" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+              <div class="slide-placeholder">
+                <span> </span>
+                <p>Festival Decoration<br/><small>Replace: photo5.jpg</small></p>
+              </div>
+            </div>
+            <div class="slide-caption">Festival Theme — Gurgaon</div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="slide-btn slide-prev" id="slidePrev" aria-label="Previous">&#8592;</button>
+        <button class="slide-btn slide-next" id="slideNext" aria-label="Next">&#8594;</button>
+
+        <!-- Dots -->
+        <div class="slide-dots" id="slideDots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+          <span class="dot" data-index="4"></span>
+        </div>
+
+        <!-- Auto toggle -->
+        <div class="slideshow-controls">
+          <button class="auto-toggle" id="autoToggle" title="Toggle auto slideshow">
+            <span class="auto-icon" id="autoIcon">⏸</span>
+            <span id="autoLabel">Auto: ON</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Thumbnail Grid -->
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo.png" alt="Decoration 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo.png"</span></div>
+          </div>
+          <p>Birthday</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo2.png" alt="Decoration 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo2.png" alt="Decoration 2" /></span></div>
+          </div>
+          <p>Anniversary</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo3.png" alt="Decoration 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo3.png" alt="Decoration 3" /></span></div>
+          </div>
+          <p>Newborn</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo4.png" alt="Decoration 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo4.png" alt="Decoration 4" /></span></div>
+          </div>
+          <p>Corporate</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo5.png" alt="Decoration 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo5.png" alt="Decoration 5" /></span></div>
+          </div>
+          <p>Festival</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="photo6.png" alt="Decoration 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="gallery-placeholder"><span><img src="photo6.png" alt="Decoration 6" /></span></div>
+          </div>
+          <p>Custom Theme</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2>Celebrations We <em>Bring to Life</em></h2>
+        <p>Every occasion deserves a magical setup — done in 60 minutes, guaranteed.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up">
+          <div class="service-icon"> </div>
+          <h3>Birthdays</h3>
+          <p>From intimate setups to grand balloon arches — make every birthday unforgettable.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-delay="100">
+          <div class="service-icon"> </div>
+          <h3>Anniversaries</h3>
+          <p>Petal art, candles, story walls — romance crafted just for you.</p>
+        </div>
+        <div class="service-card featured" data-aos="fade-up" data-delay="200">
+          <div class="service-icon"> </div>
+          <h3>Newborn Welcome</h3>
+          <p>Pastel decor, crib setups & 3D name letters for your little one's arrival.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-delay="300">
+          <div class="service-icon"> </div>
+          <h3>Corporate Events</h3>
+          <p>Branded setups, stage lighting & professional teams for office celebrations.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-delay="400">
+          <div class="service-icon"> </div>
+          <h3>Festivals</h3>
+          <p>Special festive themes for Diwali, Holi, Christmas & every occasion.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-delay="500">
+          <div class="service-icon"> </div>
+          <h3>Custom Themes</h3>
+          <p>Have a unique vision? Our designers bring your dream setup to reality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Process</span>
+        <h2>From Booking to <em>Beautiful</em></h2>
+        <p>Every kit is pre-assembled at our hub — your decorator just arrives and executes. That's how we guarantee 60 minutes.</p>
+      </div>
+      <div class="steps-wrap">
+        <div class="step" data-step="01">
+          <div class="step-icon-wrap">
+            <div class="step-icon"> </div>
+          </div>
+          <div class="step-content">
+            <h3>Book</h3>
+            <p>App or WhatsApp — pick your occasion & theme. No advance planning needed. Same-day, always.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-step="02">
+          <div class="step-icon-wrap">
+            <div class="step-icon"> </div>
+          </div>
+          <div class="step-content">
+            <h3>Dispatch</h3>
+            <p>Nearest decorator assigned from our hub. Arrives in 20–25 minutes with a sealed, pre-packed kit.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-step="03">
+          <div class="step-icon-wrap">
+            <div class="step-icon"> </div>
+          </div>
+          <div class="step-content">
+            <h3>Decorate</h3>
+            <p>Professional setup in 35–40 minutes. No mess, no hassle — just magic happening before your eyes.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-step="04">
+          <div class="step-icon-wrap">
+            <div class="step-icon"> </div>
+          </div>
+          <div class="step-content">
+            <h3>Delight</h3>
+            <p>Photo proof + digital card sent via WhatsApp. Your perfect celebration, delivered.</p>
+          </div>
+        </div>
+      </div>
+      <div class="guarantee-banner">
+        <span class="g-icon"> </span>
+        <div>
+          <strong>60-Minute Guarantee — Always</strong>
+          <p>Missed deadline? No questions asked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PACKAGES ===== -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2>Our <em>Celebration Packages</em></h2>
+        <p>Transparent pricing. No surprises. Choose what fits your occasion.</p>
+      </div>
+      <div class="packages-grid">
+        <div class="pkg-card">
+          <div class="pkg-tag">Starter</div>
+          <div class="pkg-icon"> </div>
+          <h3>QuickGlow</h3>
+          <div class="pkg-price">₹1,499</div>
+          <ul>
+            <li>✓ 30 balloons</li>
+            <li>✓ Foil number balloon</li>
+            <li>✓ Happy Birthday banner</li>
+            <li>✓ Fairy lights</li>
+          </ul>
+          <a href="#contact" class="btn-pkg">Book Now</a>
+        </div>
+        <div class="pkg-card popular">
+          <div class="pkg-tag popular-tag">Most Popular</div>
+          <div class="pkg-icon"> </div>
+          <h3>CelebPro</h3>
+          <div class="pkg-price">₹2,999</div>
+          <ul>
+            <li>✓ 50 balloons</li>
+            <li>✓ Photo backdrop</li>
+            <li>✓ LED lights</li>
+            <li>✓ Table setup</li>
+          </ul>
+          <a href="#contact" class="btn-pkg btn-pkg-pop">Book Now</a>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-tag">Baby</div>
+          <div class="pkg-icon"> </div>
+          <h3>BabyBloom</h3>
+          <div class="pkg-price">₹3,999</div>
+          <ul>
+            <li>✓ Pastel balloon decor</li>
+            <li>✓ Crib setup</li>
+            <li>✓ 3D name letters</li>
+            <li>✓ Welcome banner</li>
+          </ul>
+          <a href="#contact" class="btn-pkg">Book Now</a>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-tag">Romance</div>
+          <div class="pkg-icon"> </div>
+          <h3>RomanceKit</h3>
+          <div class="pkg-price">₹4,499</div>
+          <ul>
+            <li>✓ Petal art floor design</li>
+            <li>✓ Candles & fairy lights</li>
+            <li>✓ 'Our Story' timeline wall</li>
+            <li>✓ Rose decor</li>
+          </ul>
+          <a href="#contact" class="btn-pkg">Book Now</a>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-tag">Premium</div>
+          <div class="pkg-icon"> </div>
+          <h3>RoyalFest</h3>
+          <div class="pkg-price">₹5,499</div>
+          <ul>
+            <li>✓ Full room transformation</li>
+            <li>✓ Flower wall backdrop</li>
+            <li>✓ LED arch</li>
+            <li>✓ Premium theme setup</li>
+          </ul>
+          <a href="#contact" class="btn-pkg">Book Now</a>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-tag">Corporate</div>
+          <div class="pkg-icon"> </div>
+          <h3>CorpBash</h3>
+          <div class="pkg-price">₹12,000+</div>
+          <ul>
+            <li>✓ Branded setup</li>
+            <li>✓ Stage lighting</li>
+            <li>✓ 2–3 decorators</li>
+            <li>✓ Custom theme</li>
+          </ul>
+          <a href="#contact" class="btn-pkg">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY BLOOMIT ===== -->
+  <section class="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-text">
+          <span class="section-tag">Why BloomIt</span>
+          <h2>The <em>Only Service</em> That Does It All</h2>
+          <p>No competitor combines speed + standardised themes + guaranteed 60-minute deployment. BloomIt is Blinkit for celebrations.</p>
+          <div class="why-list">
+            <div class="why-item">
+              <span class="why-icon"> </span>
+              <div>
+                <strong>60-Minute Guarantee</strong>
+                <p>Industry's only timed deployment promise, 24/7.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-icon"> </span>
+              <div>
+                <strong>Pre-Assembled Kits</strong>
+                <p>No on-site building. Every kit sealed & ready at our hub.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-icon"> </span>
+              <div>
+                <strong>Dark Store Network</strong>
+                <p>Hubs across Gurgaon, South Delhi & Noida for fast delivery.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-icon"> </span>
+              <div>
+                <strong>Photo Proof Every Time</strong>
+                <p>We send setup photos & a digital card via WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual">
+          <div class="comparison-table">
+            <div class="comp-header">
+              <span></span>
+              <span class="comp-bloomit">BloomIt</span>
+              <span>Others</span>
+            </div>
+            <div class="comp-row">
+              <span>Same-day booking</span>
+              <span class="yes">✓</span>
+              <span class="no">✗</span>
+            </div>
+            <div class="comp-row">
+              <span>60-min guarantee</span>
+              <span class="yes">✓</span>
+              <span class="no">✗</span>
+            </div>
+            <div class="comp-row">
+              <span>Fixed transparent pricing</span>
+              <span class="yes">✓</span>
+              <span class="no">✗</span>
+            </div>
+            <div class="comp-row">
+              <span>24/7 availability</span>
+              <span class="yes">✓</span>
+              <span class="no">✗</span>
+            </div>
+            <div class="comp-row">
+              <span>Photo proof delivery</span>
+              <span class="yes">✓</span>
+              <span class="no">✗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COVERAGE ===== -->
+  <section class="coverage">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Locations</span>
+        <h2>Currently Serving <em>Delhi NCR</em></h2>
+      </div>
+      <div class="hubs-grid">
+        <div class="hub-card">
+          <div class="hub-num">01</div>
+          <h3>South Delhi</h3>
+          <p>Lajpat Nagar / Greater Kailash</p>
+          <span class="hub-orders">300–400 orders/month</span>
+        </div>
+        <div class="hub-card active">
+          <div class="hub-num">02</div>
+          <h3>Gurgaon</h3>
+          <p>Sector 45 / MG Road</p>
+          <span class="hub-orders">350–450 orders/month</span>
+        </div>
+        <div class="hub-card">
+          <div class="hub-num">03</div>
+          <h3>Noida</h3>
+          <p>Sector 18 / Sector 62</p>
+          <span class="hub-orders">250–350 orders/month</span>
+        </div>
+      </div>
+      <p class="coverage-note">Mumbai & Bengaluru launch coming in Year 2  </p>
+    </div>
+  </section>
+
+  <!-- ===== FOUNDER ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="founder-wrap">
+        <div class="founder-img-wrap">
+          <div class="founder-img">
+            <img src="image.png" alt="Niraj Watsalya — Founder BloomIt" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="founder-placeholder">
+              <span>NW</span>
+              <p>Add founder.jpg<br/>in same folder</p>
+            </div>
+          </div>
+          <div class="founder-badge">Founder & CEO</div>
+        </div>
+        <div class="founder-content">
+          <span class="section-tag">Meet the Founder</span>
+          <h2>The Mind Behind <em>BloomIt</em></h2>
+          <h3 class="founder-name">Niraj Watsalya</h3>
+          <p class="founder-bio">Niraj brings 5+ years of deep expertise in sales, marketing, B2B business development, and startup operations. His diverse background — from driving revenue strategies to navigating the B2B landscape — positions him uniquely to build India's fastest celebration delivery platform.</p>
+          <p class="founder-bio">His vision: <em>"BloomIt is not a decoration company — it is a happiness delivery platform."</em></p>
+          <div class="founder-contact">
+            <a href="tel:6200212563" class="contact-chip">  6200212563</a>
+            <a href="mailto:mr.watsalya@gmail.com" class="contact-chip">  mr.watsalya@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / BOOKING ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <span class="section-tag light">Book Now</span>
+          <h2>Let's Celebrate <em>Together</em></h2>
+          <p>Fill the form or reach us directly on WhatsApp. We respond in minutes.</p>
+          <a href="https://wa.me/916200212563" class="whatsapp-btn" target="_blank">
+            <span> </span> Book on WhatsApp
+          </a>
+          <div class="contact-details">
+            <div>  Delhi NCR — Gurgaon, South Delhi, Noida</div>
+            <div>  Available 24/7</div>
+            <div>  6200212563</div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="booking-form" id="bookingForm" onsubmit="return false;">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Rahul Sharma" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 98765 43210" required />
+            </div>
+            <!-- ===== NEW ADDRESS FIELD ===== -->
+            <div class="form-group">
+              <label>Complete Address</label>
+              <textarea placeholder="Flat No., Building, Street, Area, City, Pincode..." rows="2" id="addressField" required></textarea>
+            </div>
+            <div class="form-group">
+              <label>Occasion</label>
+              <select required>
+                <option value="">Select occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Newborn Welcome</option>
+                <option>Corporate Event</option>
+                <option>Festival</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Package</label>
+              <select required>
+                <option value="">Select package</option>
+                <option>QuickGlow — ₹1,499</option>
+                <option>CelebPro — ₹2,999</option>
+                <option>BabyBloom — ₹3,999</option>
+                <option>RomanceKit — ₹4,499</option>
+                <option>RoyalFest — ₹5,499</option>
+                <option>CorpBash — ₹12,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Date & Time</label>
+              <input type="datetime-local" required />
+            </div>
+            <div class="form-group">
+              <label>Message (Optional)</label>
+              <textarea placeholder="Any special requests or details..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Send Booking Request  </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon"> </span>
+            <span class="logo-text">BloomIt</span>
+          </div>
+          <p>India's First 60-Minute On-Demand Celebration Decoration Service.</p>
+          <p class="footer-tagline">"Happiness, Delivered."</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#services">Services</a>
+          <a href="#packages">Packages</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#about">About Us</a>
+        </div>
+        <div class="footer-links">
+          <h4>Occasions</h4>
+          <a href="#contact">Birthdays</a>
+          <a href="#contact">Anniversaries</a>
+          <a href="#contact">Newborn</a>
+          <a href="#contact">Corporate</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="tel:6200212563">  6200212563</a>
+          <a href="mailto:mr.watsalya@gmail.com">  mr.watsalya@gmail.com</a>
+          <a href="https://wa.me/916200212563">  WhatsApp Us</a>
+          <span>  Delhi NCR</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BloomIt. All rights reserved. | Delhi NCR, India</p>
+        <p>Made with     for celebrations</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast">     Booking request sent! We'll contact you shortly.</div>
+
+  <!-- ===== MOBILE BOTTOM NAVBAR ===== -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav">
+    <a href="#hero" class="mob-nav-item active" id="mob-home">
+      <span class="mob-nav-icon">   </span>
+      <span class="mob-nav-label">Home</span>
+    </a>
+    <a href="#services" class="mob-nav-item" id="mob-services">
+      <span class="mob-nav-icon">   </span>
+      <span class="mob-nav-label">Services</span>
+    </a>
+    <a href="#contact" class="mob-nav-item mob-nav-center" id="mob-book">
+      <span class="mob-nav-icon">   </span>
+      <span class="mob-nav-label">Book Now</span>
+    </a>
+    <a href="#packages" class="mob-nav-item" id="mob-packages">
+      <span class="mob-nav-icon">   </span>
+      <span class="mob-nav-label">Packages</span>
+    </a>
+    <a href="#about" class="mob-nav-item" id="mob-about">
+      <span class="mob-nav-icon">   </span>
+      <span class="mob-nav-label">About</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
